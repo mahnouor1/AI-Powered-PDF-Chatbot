@@ -14,7 +14,7 @@ st.set_page_config(page_title="Document Genie", layout="wide")
 
 
 # This is the first API key input; no need to repeat it in the main function.
-api_key = st.text_input("Enter your Google API Key:", type="password", key="AIzaSyBQCzigpu2LhpdH2bA8rLIs90BrgyrN3AY")
+api_key = st.text_input("Enter your Google API Key:", type="password", key="google_api_key")
 
 def get_pdf_text(pdf_docs):
     text = ""
